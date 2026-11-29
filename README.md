@@ -20,7 +20,7 @@ This is a wrapper around the stock package, adding a deployment engine so that p
 
 **Important**
 
-Composing slides is a task best left for an agent or a sophisticated model (Claude Code, Codex, Gemini), since it's a direct canvas representation + some helpers for interaction.
+Composing slides using JSON is a repetitive task probably best left for an agent or a sophisticated model, since it's a direct canvas representation + some helpers for interaction. For privacy, you can use a local LLM without a harness just by pointing the LLM to docs/agent-brief.md first so it knows what type of output is required.
 
 ### Philosophy
 
